@@ -1,15 +1,15 @@
-[Declaração](#declaração)   
-[Comentários](#comentários)    
-[Formatação](#formatação)    
-[Imports](#imports)    
-[Estilo do Template](#estilo-do-template)   
-[Estilo da View](#estilo-da-view)     
-[Estilo da Model](#estilo-da-model)    
-[Uso do django.conf.settings](#uso-do-django.conf.settings)
+[1. Declaração](#1-declaração)   
+[2. Comentários](#2-comentários)    
+[3. Formatação](#3-formatação)    
+[4. Imports](#4-imports)    
+[5. Estilo do Template](#5-estilo-do-template)   
+[6. Estilo da View](#6-estilo-da-view)     
+[7. Estilo da Model](#7-estilo-da-model)    
+[8. Uso do django.conf.settings](#8-uso-do-django.conf.settings)
 
 
 ------------------------------------------------------------------------
-## Declaração
+## 1. Declaração
 * Deve-se evitar a declaração de atributos com nomes inexpressivos. Os atributos, classes e métodos devem ter nomes significativos e claros.
 
 **Não recomendado**
@@ -51,7 +51,7 @@ def cadastra_cliente():
 ```
 * O nome do método deve representar claramente o que ele faz, e deve-se utilizar verbos no titulo.
 
-## Comentários
+## 2. Comentários
 * Os comentários devem começar com letra maiúscula.
 
 * Os comentários devem estar no mesmo idioma do código.
@@ -75,12 +75,12 @@ def remove_cliente():
 * Em cada método e classe, deve-se adicionar um comentário descrevendo a funcionalidade que ele implementa.
 
 
-## Formatação
+## 3. Formatação
 * O código deve ser identado com _tabs_, utilizando um _tab_ para cada nível de identação.
 
 * O espaço entre dois blocos de código deve ser de apenas uma linha em branco (um _enter_).
 
-## Imports
+## 4. Imports
 * Os _imports_ devem estar organizados na seguinte ordem:
   * Future	                 ( futuro )
   * Standard Library	         ( biblioteca padrão)
@@ -147,7 +147,7 @@ from django.views.generic.base import View
 from django.views import View
 ```
 
-## Estilo do template
+## 5. Estilo do template
 * Coloque somente um espaço entre os colchetes e a informação presente.
 
 **Não Recomendado**
@@ -161,7 +161,7 @@ from django.views import View
 ```
 
 
-## Estilo da View
+## 6. Estilo da View
 * O primeiro parâmetro em uma função de exibição deve ser chamado de _request_.
 
 **Não Recomendado**
@@ -176,7 +176,7 @@ def my_view(request, foo):
 ```
 
 
-## Estilo da Model
+## 7. Estilo da Model
 * Nomes dos campos devem ser minúsculos, usando _underscores_ em vez de _camelCase_.
 
 **Não Recomendado**
@@ -247,7 +247,7 @@ class MyModel(models.Model):
 ```
 
 
-## Uso do `django.conf.settings`
+## 8. Uso do `django.conf.settings`
 * Os módulos não devem, em geral, usar configurações armazenadas no **django.conf.settings** no nível superior (ou seja, avaliado quando o módulo é importado).
 
 
