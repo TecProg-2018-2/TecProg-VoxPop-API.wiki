@@ -76,7 +76,7 @@ def remove_cliente():
 
 
 ## 3. Formatação
-* O código deve ser identado com _tabs_, utilizando um _tab_ para cada nível de identação.
+* O código deve ser identado com _tabs_, utilizando um _tab_ (tamanho 4) para cada nível de identação ou 4 espaços. 
 
 * O espaço entre dois blocos de código deve ser de apenas uma linha em branco (um _enter_).
 
