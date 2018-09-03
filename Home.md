@@ -10,4 +10,4 @@
 |![](https://avatars3.githubusercontent.com/u/23086119?s=70&v=4)|Lucas Penido|[@LucasPenido](https://github.com/LucasPenido)|
 |![](https://avatars3.githubusercontent.com/u/26935097?s=70&v=4)|Maria Luiza|[@mlfaa](https://github.com/mlfaa)|
 |![](https://avatars2.githubusercontent.com/u/33501171?s=70&v=4)|Shayane Alcântara|[@shayanealcantara](https://github.com/shayanealcantara)|
-|![]()|William Elias||
+|![](https://avatars2.githubusercontent.com/u/26363750?s=70&v=4)|William Elias|[@williamelias](https://github.com/williamelias)|
