@@ -7,4 +7,4 @@ No terminal execute o seguinte comando, para a exibição dos _warnings_ no Djan
 `python3 -Wall manage.py runserver`
 
 Será obtido algo parecido com a seguinte saída:
-![warnings](https://github.com/TecProg-2018-2/TecProg-VoxPop-WebApp/blob/master/docs/assets/images/warnings.png)
+![warnings](https://github.com/TecProg-2018-2/TecProg-VoxPop-API/blob/master/docs/warnings-back-end.png)
